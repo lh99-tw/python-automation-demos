@@ -1,0 +1,6 @@
+__pycache__/
+*.db
+news-crawler/results.csv
+news-crawler/report.html
+excel-report-merger/output/
+line-booking-bot/transcript.json
